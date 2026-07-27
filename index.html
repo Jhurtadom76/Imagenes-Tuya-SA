@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web - Página Principal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .hero {
+            position: relative;
+            height: 400px;
+            background: url('images/hero-banner.jpg') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            z-index: 1;
+        }
+        
+        .hero-overlay h2 {
+            font-size: 2em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .feature-card {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .feature-card img {
+            width: 100%;
+            max-width: 200px;
+            height: auto;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        
+        .feature-card h3 {
+            color: #667eea;
+            margin: 15px 0;
+        }
+        
+        .gallery {
+            margin: 50px 0;
+        }
+        
+        .gallery h2 {
+            text-align: center;
+            margin: 30px 0;
+            color: #667eea;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <header>
+            <h1>🌟 Mi Sitio Web Profesional</h1>
+            <p>Soluciones digitales innovadoras</p>
+        </header>
+        
+        <!-- HERO IMAGE -->
+        <div class="hero">
+            <img src="images/hero-banner.jpg" alt="Banner principal" style="display: none;">
+            <div class="hero-overlay">
+                <h2>Bienvenido a nuestro sitio</h2>
+            </div>
+        </div>
+        
+        <!-- MAIN CONTENT -->
+        <div class="content">
+            <h2 style="color: #667eea; margin-bottom: 20px;">Características principales</h2>
+            
+            <!-- FEATURES SECTION -->
+            <div class="features">
+                <div class="feature-card">
+                    <img src="images/feature1.png" alt="Característica 1">
+                    <h3>Velocidad</h3>
+                    <p>Carga rápida y optimizada para todos los dispositivos</p>
+                </div>
+                
+                <div class="feature-card">
+                    <img src="images/feature2.png" alt="Característica 2">
+                    <h3>Seguridad</h3>
+                    <p>Protegido con los últimos estándares de seguridad</p>
+                </div>
+                
+                <div class="feature-card">
+                    <img src="images/feature3.png" alt="Característica 3">
+                    <h3>Confiabilidad</h3>
+                    <p>99.9% de tiempo de disponibilidad garantizado</p>
+                </div>
+            </div>
+            
+            <!-- GALLERY SECTION -->
+            <div class="gallery">
+                <h2>Galería de imágenes</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/gallery1.jpg" alt="Imagen de galería 1">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery2.jpg" alt="Imagen de galería 2">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/gallery3.jpg" alt="Imagen de galería 3">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- LOGO SECTION -->
+            <div style="text-align: center; margin: 50px 0;">
+                <h2 style="color: #667eea; margin-bottom: 20px;">Nuestro logo</h2>
+                <img src="logo.svg" alt="Logo de la empresa" style="max-width: 200px; height: auto;">
+            </div>
+        </div>
+        
+        <!-- FOOTER -->
+        <footer>
+            <p>&copy; 2024 Mi Sitio Web. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+</body>
+</html>
